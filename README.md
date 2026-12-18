@@ -14,20 +14,20 @@ Bienvenue sur le dépôt de mon **mini site web personnel**, conçu pour présen
 ## 🚀 Déploiement  
 
 Le site est hébergé sur **GitHub Pages** :  
-👉 [Accéder au site](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/)  
+👉 [Accéder au site](https://nekarioloicprincejoel-byte.github.io/)  
 
 ## 📄 Documents disponibles  
 
 Téléchargez mes travaux et mémoires directement depuis le dépôt :  
 
-- [DIAPOKLC](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/DIAPO KLC.pptx)
-- [Mémoire de Licence en Fiscalité KLC](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/Memoire de Licence en Fiscalite KLC.pdf)  
-- [Mémoire de Licence en Logistique BK](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/Memoire de Licence en Logistique BK.pdf)  
-- [Mémoire de Licence en Logistique KK 2025](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/Memoire de Licence en Logistique KK 2025.pdf)  
-- [Mémoire de Licence en Management DN 2025](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/Memoire de Licence en Management DN 2025.pdf)
-- [Méthodologie de recherche 2](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/Methodologie de recherche 2.pdf)  
-- [Méthodologie de recherche 1](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/Methodologie de recherche 1.pdf)  
-- [Travail complet NK](https://nekarioloicprincejoel-byte.github.io/Mini-site-web/docs/Travail complet NK.pdf)
+- [DIAPOKLC](https://nekarioloicprincejoel-byte.github.io/docs/DIAPO KLC.pptx)
+- [Mémoire de Licence en Fiscalité KLC](https://nekarioloicprincejoel-byte.github.io/docs/Memoire de Licence en Fiscalite KLC.pdf)  
+- [Mémoire de Licence en Logistique BK](https://nekarioloicprincejoel-byte.github.io/docs/Memoire de Licence en Logistique BK.pdf)  
+- [Mémoire de Licence en Logistique KK 2025](https://nekarioloicprincejoel-byte.github.io/docs/Memoire de Licence en Logistique KK 2025.pdf)  
+- [Mémoire de Licence en Management DN 2025](https://nekarioloicprincejoel-byte.github.io/docs/Memoire de Licence en Management DN 2025.pdf)
+- [Méthodologie de recherche 2](https://nekarioloicprincejoel-byte.github.io/docs/Methodologie de recherche 2.pdf)  
+- [Méthodologie de recherche 1](https://nekarioloicprincejoel-byte.github.io/docs/Methodologie de recherche 1.pdf)  
+- [Travail complet NK](https://nekarioloicprincejoel-byte.github.io/docs/Travail complet NK.pdf)
 ## 🔗 Liens utiles  
 
 - **Facebook** : [Loïc Prince Joël NEKARIO](https://www.facebook.com/loic.nekario)  
