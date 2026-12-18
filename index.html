@@ -2,305 +2,60 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Loïc Prince Joël Nekario | Logisticien professionnel</title>
-  <meta name="description" content="Portfolio professionnel de Loïc Prince Joël Nekario, logisticien spécialisé en gestion des flux, approvisionnements, stocks, management, recherche et outils numériques.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio professionnel de Loïc Prince Joël Nekario, logisticien spécialisé en gestion des flux, informatique, bureautique et intelligence artificielle.">
   <meta name="author" content="Loïc Prince Joël Nekario">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://nekarioloicprincejoel-byte.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Loïc Prince Joël Nekario | Logisticien professionnel">
-  <meta property="og:description" content="Logisticien à Bangui, spécialisé en gestion des flux, outils numériques, IA et amélioration organisationnelle.">
+  <meta property="og:description" content="Logistique, informatique, outils numériques et intelligence artificielle au service de la performance.">
   <meta property="og:url" content="https://nekarioloicprincejoel-byte.github.io/">
-  <meta property="og:image" content="https://nekarioloicprincejoel-byte.github.io/assets/loic-prince-joel-nekario.jpg">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://nekarioloicprincejoel-byte.github.io/assets/loic-prince-joel-nekario-professional.jpg">
+  <meta name="theme-color" content="#071a33">
+  <title>Loïc Prince Joël Nekario | Logisticien professionnel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Loïc Prince Joël Nekario",
-    "jobTitle": "Logisticien professionnel",
-    "description": "Professionnel de la logistique, de la gestion des flux et des outils numériques.",
-    "url": "https://nekarioloicprincejoel-byte.github.io/",
-    "email": "mailto:nekarioloicprincejoel@gmail.com",
-    "telephone": "+23672130432",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Bangui",
-      "addressCountry": "CF"
-    },
-    "sameAs": [
-      "https://www.facebook.com/loic.nekario",
-      "https://t.me/LoicPrinceJoel"
-    ]
+    "@context":"https://schema.org","@type":"Person","name":"Loïc Prince Joël Nekario",
+    "jobTitle":"Logisticien professionnel","url":"https://nekarioloicprincejoel-byte.github.io/",
+    "email":"mailto:nekarioloicprincejoel@gmail.com","telephone":"+23672130432",
+    "address":{"@type":"PostalAddress","addressLocality":"Bangui","addressCountry":"CF"},
+    "sameAs":["https://www.facebook.com/loic.nekario","https://t.me/LoicPrinceJoel"]
   }
   </script>
   <style>
-    :root {
-      --ink: #14253d;
-      --ink-soft: #3c506b;
-      --navy: #0b2b50;
-      --blue: #1769aa;
-      --gold: #d79b22;
-      --gold-light: #f7e8be;
-      --paper: #f7f9fc;
-      --white: #ffffff;
-      --line: #dce5ef;
-      --shadow: 0 18px 45px rgba(20, 37, 61, .10);
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      color: var(--ink);
-      background: var(--paper);
-      line-height: 1.65;
-    }
-    a { color: inherit; }
-    .skip-link {
-      position: absolute; left: -9999px; top: 0; z-index: 100;
-      padding: .75rem 1rem; background: var(--gold); color: var(--ink); font-weight: 700;
-    }
-    .skip-link:focus { left: 1rem; top: 1rem; }
-    .container { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
-
-    header {
-      position: sticky; top: 0; z-index: 20;
-      background: rgba(11, 43, 80, .96); color: var(--white);
-      border-bottom: 1px solid rgba(255,255,255,.12);
-      backdrop-filter: blur(12px);
-    }
-    .nav-wrap { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-    .brand { text-decoration: none; font-weight: 800; letter-spacing: .03em; }
-    .brand span { display: block; color: #c9d8e9; font-size: .72rem; font-weight: 500; letter-spacing: .08em; margin-top: .1rem; }
-    nav { display: flex; align-items: center; gap: .25rem; flex-wrap: wrap; justify-content: flex-end; }
-    nav a { padding: .55rem .8rem; border-radius: 999px; text-decoration: none; color: #eef5fc; font-size: .92rem; }
-    nav a:hover, nav a:focus-visible { background: rgba(255,255,255,.13); color: #fff; outline: none; }
-
-    .hero { background: linear-gradient(135deg, var(--navy) 0%, #124e83 62%, #1d6f9d 100%); color: var(--white); padding: clamp(4.4rem, 10vw, 7.5rem) 0 5rem; }
-    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
-    .eyebrow { color: var(--gold-light); text-transform: uppercase; font-size: .78rem; font-weight: 800; letter-spacing: .16em; }
-    h1 { margin: .6rem 0 1rem; max-width: 720px; font-size: clamp(2.35rem, 5vw, 4.6rem); line-height: 1.08; letter-spacing: -.045em; }
-    .hero p { max-width: 660px; color: #dbeafa; font-size: clamp(1rem, 2vw, 1.2rem); }
-    .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.7rem; }
-    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .65rem 1.05rem; border-radius: .65rem; text-decoration: none; font-weight: 750; border: 1px solid transparent; transition: transform .2s ease, background .2s ease; }
-    .button:hover { transform: translateY(-2px); }
-    .button-primary { background: var(--gold); color: var(--ink); }
-    .button-secondary { color: var(--white); border-color: rgba(255,255,255,.45); }
-    .button-secondary:hover { background: rgba(255,255,255,.12); }
-    .hero-card { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 1.2rem; padding: 1.5rem; box-shadow: var(--shadow); }
-    .hero-card h2 { margin-top: 0; font-size: 1.15rem; }
-    .hero-card ul { margin: 0; padding-left: 1.2rem; color: #e5f0fb; }
-    .hero-card li + li { margin-top: .55rem; }
-    .profile-card { display: grid; grid-template-columns: 150px 1fr; gap: 1.2rem; align-items: center; }
-    .profile-photo { width: 150px; height: 190px; object-fit: cover; object-position: center top; border-radius: 1rem; border: 3px solid rgba(255,255,255,.7); box-shadow: 0 12px 28px rgba(0,0,0,.2); }
-    .profile-card h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
-    .profile-card p { margin: 0; color: #e5f0fb; font-size: .92rem; }
-
-    main { padding: 4rem 0; }
-    section { scroll-margin-top: 96px; }
-    .section-head { max-width: 720px; margin-bottom: 1.7rem; }
-    .section-kicker { color: var(--blue); text-transform: uppercase; font-size: .75rem; font-weight: 800; letter-spacing: .14em; }
-    h2 { margin: .35rem 0 .55rem; font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: 1.2; }
-    .section-head p { color: var(--ink-soft); margin: 0; }
-    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 4.2rem; }
-    .card { background: var(--white); border: 1px solid var(--line); border-radius: 1rem; padding: 1.5rem; box-shadow: 0 8px 25px rgba(20,37,61,.05); }
-    .card h3 { margin-top: 0; font-size: 1.12rem; }
-    .check-list { padding: 0; margin: 0; list-style: none; display: grid; gap: .7rem; }
-    .check-list li { display: flex; gap: .65rem; align-items: flex-start; }
-    .check-list li::before { content: "✓"; color: var(--gold); font-weight: 900; }
-
-    .skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 4.2rem; }
-    .skill { background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--blue); border-radius: .85rem; padding: 1.25rem; }
-    .skill h3 { margin: 0 0 .45rem; font-size: 1rem; }
-    .skill p { color: var(--ink-soft); margin: 0; font-size: .92rem; }
-    .timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 4.2rem; }
-    .timeline article { background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: .85rem; padding: 1.25rem; }
-    .timeline h3 { margin: 0 0 .45rem; font-size: 1rem; }
-    .timeline p { margin: 0; color: var(--ink-soft); font-size: .92rem; }
-
-    .documents { margin-bottom: 4.2rem; }
-    .document-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-    .document-card { background: var(--white); border: 1px solid var(--line); border-radius: 1rem; padding: 1.35rem; }
-    .document-card h3 { margin: 0 0 .85rem; color: var(--navy); font-size: 1.08rem; }
-    .document-card ul { list-style: none; margin: 0; padding: 0; }
-    .document-card li + li { border-top: 1px solid #edf1f5; }
-    .document-card a { display: flex; justify-content: space-between; gap: 1rem; padding: .72rem 0; color: var(--blue); text-decoration: none; font-weight: 650; font-size: .94rem; }
-    .document-card a::after { content: "↗"; color: var(--gold); flex: 0 0 auto; }
-    .document-card a:hover, .document-card a:focus-visible { color: var(--navy); text-decoration: underline; outline: none; }
-
-    .contact { background: var(--navy); color: var(--white); border-radius: 1.3rem; padding: clamp(1.5rem, 4vw, 3rem); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
-    .contact h2 { margin-top: 0; }
-    .contact p { color: #d9e8f5; }
-    .contact-list { display: grid; gap: .7rem; }
-    .contact-list a { color: var(--white); text-decoration: none; padding: .75rem 1rem; border: 1px solid rgba(255,255,255,.18); border-radius: .65rem; }
-    .contact-list a:hover, .contact-list a:focus-visible { border-color: var(--gold); background: rgba(255,255,255,.08); outline: none; }
-
-    footer { margin-top: 4rem; padding: 2rem 0; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .9rem; }
-    .footer-wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-    .footer-wrap a { color: var(--blue); }
-
-    @media (max-width: 820px) {
-      .hero-grid, .about, .contact { grid-template-columns: 1fr; }
-      .skills { grid-template-columns: repeat(2, 1fr); }
-      .timeline { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 560px) {
-      .nav-wrap { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
-      nav { justify-content: flex-start; }
-      nav a { padding: .4rem .55rem; font-size: .85rem; }
-      .hero { padding-top: 3.6rem; }
-      .skills, .document-grid { grid-template-columns: 1fr; }
-      .profile-card { grid-template-columns: 110px 1fr; gap: .8rem; }
-      .profile-photo { width: 110px; height: 145px; }
-      main { padding-top: 3rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; }
-    }
+    :root{--navy:#071a33;--blue:#1167a8;--blue2:#2b9bd0;--gold:#f2b544;--orange:#ef8d32;--paper:#f6f8fb;--white:#fff;--muted:#66788d;--line:#dfe8f1;--shadow:0 18px 48px rgba(7,26,51,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--navy);background:var(--paper);line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 36px));margin:auto}
+    header{position:sticky;top:0;z-index:30;background:rgba(7,26,51,.97);color:#fff;box-shadow:0 4px 20px rgba(0,0,0,.12)}.nav{min-height:76px;display:flex;align-items:center;gap:24px}.logo{font-weight:900;letter-spacing:.05em;margin-right:auto}.logo small{display:block;color:#b8cbe0;font-size:.66rem;letter-spacing:.15em;margin-top:3px}.menu-button{display:none;order:-1;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:7px 10px;font-size:1.3rem;cursor:pointer}.nav-links{display:flex;align-items:center;gap:4px}.nav-links a{color:#edf5fc;padding:10px 13px;border-radius:999px;font-size:.9rem}.nav-links a:hover{background:rgba(255,255,255,.13)}
+    .hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#071a33 0%,#0b3d70 64%,#197da9 100%);padding:84px 0 90px}.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.14);border-radius:50%}.hero:before{width:570px;height:570px;right:-220px;top:-210px}.hero:after{width:340px;height:340px;left:-190px;bottom:-220px}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:72px}.eyebrow,.kicker{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:900}.eyebrow{color:var(--gold)}h1{font-size:clamp(2.4rem,5.8vw,5rem);line-height:1.04;letter-spacing:-.055em;max-width:720px;margin:15px 0 20px}.hero p{color:#dceaf7;max-width:650px;font-size:1.1rem}.actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 17px;border-radius:9px;font-weight:850;transition:.2s ease}.button:hover{transform:translateY(-3px)}.button-primary{background:var(--gold);color:var(--navy)}.button-outline{border:1px solid rgba(255,255,255,.55);color:#fff}.button-outline:hover{background:rgba(255,255,255,.12)}.portrait-wrap{position:relative;width:max-content;margin:auto}.portrait-wrap:after{content:"";position:absolute;inset:18px -16px -16px 16px;border:3px solid var(--gold);border-radius:22px;z-index:0}.portrait{position:relative;z-index:1;width:270px;height:345px;object-fit:cover;object-position:center top;border:7px solid #fff;border-radius:22px;box-shadow:var(--shadow)}.portrait-label{position:absolute;z-index:2;right:-25px;bottom:25px;background:#fff;color:var(--navy);padding:12px 15px;border-radius:10px;box-shadow:var(--shadow);font-size:.78rem;font-weight:850}
+    section{padding:82px 0}.section-head{max-width:710px;margin-bottom:30px}.kicker{color:var(--blue)}h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;margin:8px 0 11px}.section-head p,.about-text{color:var(--muted)}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:-38px;position:relative;z-index:4}.quick-card,.skill-card,.panel,.document-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 25px rgba(7,26,51,.05)}.quick-card{padding:21px}.quick-icon,.skill-icon{display:grid;place-items:center;background:#eaf5fc;color:var(--blue);border-radius:12px;width:44px;height:44px;font-size:1.35rem;margin-bottom:12px}.quick-card h3{font-size:1rem;margin:0 0 4px}.quick-card p{color:var(--muted);font-size:.84rem;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.panel{padding:30px}.panel h3{margin-top:0}.check-list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}.check-list li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:10px}.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skill-card{padding:22px;border-top:4px solid var(--blue2);transition:.2s}.skill-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.skill-card h3{margin:0 0 7px;font-size:1rem}.skill-card p{margin:0;color:var(--muted);font-size:.88rem}.office-icon{width:30px;height:30px;display:grid;grid-template-columns:1fr 1fr;gap:2px}.office-icon span{border-radius:2px}.office-icon span:nth-child(1){background:#f35325}.office-icon span:nth-child(2){background:#81bc06}.office-icon span:nth-child(3){background:#05a6f0}.office-icon span:nth-child(4){background:#ffba08}
+    .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.timeline article{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:22px}.timeline h3{margin:0 0 6px;font-size:1rem}.timeline p{color:var(--muted);font-size:.88rem;margin:0}.documents{background:#eef3f8}.document-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.document-card{padding:22px}.document-card h3{margin:0 0 10px;color:var(--navy);font-size:1.03rem}.document-card ul{list-style:none;padding:0;margin:0}.document-card li+li{border-top:1px solid #edf1f5}.document-card a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;color:var(--blue);font-size:.88rem;font-weight:750}.document-card a:after{content:"↗";color:var(--orange)}
+    .contact{background:var(--navy);color:#fff;border-radius:22px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact p{color:#ccdeed;max-width:570px}.contact-links{display:flex;flex-wrap:wrap;gap:10px}.contact-links a{border:1px solid rgba(255,255,255,.25);border-radius:9px;padding:11px 14px;font-weight:750}.contact-links a:hover{border-color:var(--gold);background:rgba(255,255,255,.1)}footer{padding:28px 0;color:var(--muted);font-size:.88rem}.footer-wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.whatsapp{position:fixed;right:19px;bottom:19px;z-index:20;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#1fb968;color:#fff;font-size:1.4rem;box-shadow:0 8px 25px rgba(0,0,0,.2)}
+    @media(max-width:900px){.menu-button{display:block}.nav{position:relative}.nav-links{display:none;position:absolute;left:0;right:0;top:70px;padding:10px;background:var(--navy);border:1px solid rgba(255,255,255,.16);border-radius:13px;box-shadow:var(--shadow)}.nav-links.open{display:grid}.nav-links a{padding:12px}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-grid{gap:48px}.skills-grid{grid-template-columns:repeat(2,1fr)}.quick-grid{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr}.contact{display:block}.contact-links{margin-top:24px}}
+    @media(max-width:560px){.container{width:min(100% - 28px,1160px)}.hero{padding:66px 0 72px}section{padding:62px 0}.quick-grid,.skills-grid,.document-grid{grid-template-columns:1fr}.portrait{width:225px;height:290px}.portrait-label{right:-8px}.contact{padding:25px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
-  <header>
-    <div class="container nav-wrap">
-      <a class="brand" href="#accueil">Loïc Prince Joël Nekario<span>LOGISTICIEN PROFESSIONNEL</span></a>
-      <nav aria-label="Navigation principale">
-        <a href="#apropos">À propos</a>
-        <a href="#competences">Compétences</a>
-        <a href="#realisations">Réalisations</a>
-        <a href="#documents">Travaux</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
+  <a href="#contenu" style="position:absolute;left:-9999px">Aller au contenu</a>
+  <header><div class="container nav"><button class="menu-button" id="menuButton" aria-label="Ouvrir le menu" aria-expanded="false">☰</button><a class="logo" href="#accueil">LOÏC NEKARIO<small>LOGISTIQUE · NUMÉRIQUE · IA</small></a><nav class="nav-links" id="navLinks" aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#realisations">Réalisations</a><a href="#documents">Travaux</a><a href="#contact">Contact</a></nav></div></header>
   <main id="contenu">
-    <section class="hero" id="accueil" aria-labelledby="titre-principal">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Portfolio professionnel · Bangui, RCA</div>
-          <h1 id="titre-principal">Logistique, flux et outils numériques au service de la performance.</h1>
-          <p>Je suis Loïc Prince Joël Nekario, logisticien professionnel spécialisé dans les approvisionnements, les stocks, la distribution et l’amélioration des flux. Je combine la logistique avec l’informatique, la bureautique, l’intelligence artificielle et la création d’outils numériques.</p>
-          <div class="actions">
-            <a class="button button-primary" href="#documents">Consulter mes travaux</a>
-            <a class="button button-secondary" href="#contact">Me contacter</a>
-            <a class="button button-secondary" href="docs/CV_Loic_Prince_Joel_Nekario.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
-          </div>
-        </div>
-        <aside class="hero-card profile-card" aria-label="Profil de Loïc Prince Joël Nekario">
-          <img class="profile-photo" src="assets/loic-prince-joel-nekario.jpg" alt="Portrait professionnel de Loïc Prince Joël Nekario">
-          <div>
-            <h2>Un profil polyvalent</h2>
-            <p>Logistique, Pack Office, IA, installation de systèmes et logiciels, développement web et recherche.</p>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <div class="container">
-      <section id="apropos" class="about" aria-labelledby="titre-apropos">
-        <div class="section-head">
-          <div class="section-kicker">À propos</div>
-          <h2 id="titre-apropos">Un profil orienté analyse et amélioration continue</h2>
-          <p>Titulaire d’une Licence professionnelle en Logistique et Flux Internationaux et actuellement en Master 1, je combine une formation académique en logistique avec une pratique des outils numériques.</p>
-        </div>
-        <div class="card">
-          <h3>Ma méthode de travail</h3>
-          <ul class="check-list">
-            <li>Analyser les besoins et les flux avant de proposer une solution.</li>
-            <li>Structurer l’information pour faciliter la décision et le suivi.</li>
-            <li>Respecter les procédures tout en recherchant des améliorations concrètes.</li>
-            <li>Utiliser les outils numériques et l’IA de manière responsable.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="competences" aria-labelledby="titre-competences">
-        <div class="section-head">
-          <div class="section-kicker">Compétences</div>
-          <h2 id="titre-competences">Ce que je peux apporter</h2>
-          <p>Des compétences opérationnelles en logistique complétées par une maîtrise des outils numériques et une bonne capacité d’adaptation aux nouvelles technologies.</p>
-        </div>
-        <div class="skills">
-          <article class="skill"><h3>Approvisionnements & stocks</h3><p>Suivi des besoins, organisation des stocks et analyse des activités logistiques.</p></article>
-          <article class="skill"><h3>Flux & distribution</h3><p>Gestion de la distribution, de la production et des chaînes d’approvisionnement.</p></article>
-          <article class="skill"><h3>Management & RH</h3><p>Appui au recrutement, pointage, congés, absences et coordination des activités.</p></article>
-          <article class="skill"><h3>Numérique & IA</h3><p>Recherche, rédaction, synthèse, création de contenus, IA générative et gestion d’un site web.</p></article>
-          <article class="skill"><h3>Informatique & bureautique</h3><p>Word, Excel, PowerPoint, Publisher, Outlook, Internet et apprentissage rapide de nouveaux outils.</p></article>
-          <article class="skill"><h3>Systèmes & logiciels</h3><p>Installation, configuration et mise en service de systèmes et de logiciels informatiques.</p></article>
-        </div>
-      </section>
-
-      <section id="realisations" aria-labelledby="titre-realisations">
-        <div class="section-head">
-          <div class="section-kicker">Parcours</div>
-          <h2 id="titre-realisations">Expériences et réalisations</h2>
-          <p>Des projets qui illustrent ma capacité à organiser l’information, utiliser les outils numériques et transmettre des solutions concrètes.</p>
-        </div>
-        <div class="timeline">
-          <article><h3>Création du portfolio professionnel</h3><p>Conception et mise en ligne d’un site GitHub Pages pour présenter un parcours, des compétences et des ressources.</p></article>
-          <article><h3>Outils numériques & intelligence artificielle</h3><p>Utilisation de l’IA pour rechercher, analyser, reformuler, structurer des documents et produire des contenus.</p></article>
-          <article><h3>Logistique & amélioration continue</h3><p>Formation en gestion des approvisionnements, stocks, flux, distribution, production et parc automobile.</p></article>
-        </div>
-      </section>
-
-      <section id="documents" class="documents" aria-labelledby="titre-documents">
-        <div class="section-head">
-          <div class="section-kicker">Bibliothèque</div>
-          <h2 id="titre-documents">Travaux et documents</h2>
-          <p>Une sélection de présentations, mémoires et travaux académiques. Les fichiers s’ouvrent dans un nouvel onglet.</p>
-        </div>
-        <div class="document-grid">
-          <article class="document-card"><h3>Présentations</h3><ul>
-            <li><a href="docs/Diapo%20G.pptx" target="_blank" rel="noopener">Diapo G</a></li>
-            <li><a href="docs/DIAPO%20KLC.pptx" target="_blank" rel="noopener">Diapo KLC</a></li>
-          </ul></article>
-          <article class="document-card"><h3>Mémoires de licence</h3><ul>
-            <li><a href="docs/M%C3%A9moire%20complet%20SP.pdf" target="_blank" rel="noopener">Mémoire complet SP</a></li>
-            <li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Fiscalit%C3%A9%20KLC.pdf" target="_blank" rel="noopener">Mémoire de licence en fiscalité</a></li>
-            <li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Logistique%20BK.pdf" target="_blank" rel="noopener">Mémoire de licence en logistique BK</a></li>
-            <li><a href="docs/M%C3%A9moire%20valid%C3%A9%20%202025.pdf" target="_blank" rel="noopener">Mémoire validé 2025</a></li>
-          </ul></article>
-          <article class="document-card"><h3>Recherches académiques</h3><ul>
-            <li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Logistique%20KK%202025.pdf" target="_blank" rel="noopener">Mémoire de licence en logistique KK</a></li>
-            <li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Management%20DN%202025.pdf" target="_blank" rel="noopener">Mémoire de licence en management</a></li>
-            <li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20R%C3%A9seau%20et%20T%C3%A9l%C3%A9communication.pdf" target="_blank" rel="noopener">Mémoire en réseau et télécommunication</a></li>
-          </ul></article>
-          <article class="document-card"><h3>Méthodologie & travaux</h3><ul>
-            <li><a href="docs/M%C3%A9thodologie%20de%20recherche%201.pdf" target="_blank" rel="noopener">Méthodologie de recherche 1</a></li>
-            <li><a href="docs/M%C3%A9thodologie%20de%20recherche%202.pdf" target="_blank" rel="noopener">Méthodologie de recherche 2</a></li>
-            <li><a href="docs/Travail%20complet%20NK.pdf" target="_blank" rel="noopener">Travail complet NK</a></li>
-            <li><a href="docs/TD%20NTIC%20annuaire%20de%20recherche%20et%20moteur%20de%20recherche.pdf" target="_blank" rel="noopener">TD NTIC : annuaire et moteur de recherche</a></li>
-          </ul></article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact" aria-labelledby="titre-contact">
-        <div>
-          <div class="section-kicker" style="color: var(--gold-light);">Contact</div>
-          <h2 id="titre-contact">Échangeons sur un projet ou une collaboration.</h2>
-          <p>Pour une question, une collaboration, une demande de document ou une opportunité professionnelle, vous pouvez me contacter directement.</p>
-        </div>
-        <div class="contact-list">
-          <a href="mailto:nekarioloicprincejoel@gmail.com">✉️ nekarioloicprincejoel@gmail.com</a>
-          <a href="https://wa.me/23672130432" target="_blank" rel="noopener">📱 WhatsApp : +236 72 13 04 32</a>
-          <a href="https://t.me/LoicPrinceJoel" target="_blank" rel="noopener">💬 Telegram : Loïc Prince Joël Nekario</a>
-          <a href="https://www.facebook.com/loic.nekario" target="_blank" rel="noopener">🌐 Facebook : Loïc Nekario</a>
-        </div>
-      </section>
-    </div>
+    <section class="hero" id="accueil"><div class="container hero-grid"><div><div class="eyebrow">Portfolio professionnel · Bangui, RCA</div><h1>Un profil fiable pour des organisations performantes.</h1><p>Je suis Loïc Prince Joël Nekario, logisticien professionnel spécialisé dans les approvisionnements, les stocks, la distribution et l’amélioration des flux. Je combine la logistique avec l’informatique, la bureautique et l’intelligence artificielle.</p><div class="actions"><a class="button button-primary" href="docs/CV_Loic_Prince_Joel_Nekario.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i>&nbsp; Télécharger mon CV</a><a class="button button-outline" href="https://wa.me/23672130432" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>&nbsp; Me contacter</a></div></div><div class="portrait-wrap"><img class="portrait" src="assets/loic-prince-joel-nekario-professional.jpg" alt="Portrait professionnel de Loïc Prince Joël Nekario"><div class="portrait-label">Logisticien · Informaticien</div></div></div></section>
+    <div class="container"><div class="quick-grid"><article class="quick-card"><div class="quick-icon"><i class="fa-solid fa-truck-fast"></i></div><h3>Logistique</h3><p>Stocks, flux, achats et distribution.</p></article><article class="quick-card"><div class="quick-icon"><i class="fa-solid fa-laptop"></i></div><h3>Informatique</h3><p>Pack Office, systèmes et logiciels.</p></article><article class="quick-card"><div class="quick-icon"><i class="fa-solid fa-robot"></i></div><h3>Intelligence artificielle</h3><p>Recherche, analyse et création.</p></article><article class="quick-card"><div class="quick-icon"><i class="fa-solid fa-code"></i></div><h3>Web</h3><p>Création et gestion de sites.</p></article></div></div>
+    <section id="apropos"><div class="container about-grid"><div class="section-head"><div class="kicker">À propos de moi</div><h2>Un profil polyvalent, rigoureux et orienté solutions.</h2><p class="about-text">Titulaire d’une Licence professionnelle en Logistique et Flux Internationaux et actuellement en Master 1, je combine la gestion des flux avec la maîtrise des outils numériques et de l’IA.</p></div><div class="panel"><h3>Ma méthode de travail</h3><ul class="check-list"><li>Analyser les besoins avant de proposer une solution.</li><li>Structurer l’information pour faciliter la décision.</li><li>Respecter les procédures et rechercher l’amélioration continue.</li><li>Utiliser la technologie de manière responsable.</li></ul></div></div></section>
+    <section id="competences"><div class="container"><div class="section-head"><div class="kicker">Mes compétences</div><h2>Ce que je peux apporter.</h2><p>Des compétences opérationnelles et numériques pour accompagner les personnes, les équipes et les organisations.</p></div><div class="skills-grid"><article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-boxes-stacked"></i></div><h3>Logistique & stocks</h3><p>Approvisionnements, stocks, flux, distribution, production et parc automobile.</p></article><article class="skill-card"><div class="skill-icon"><span class="office-icon"><span></span><span></span><span></span><span></span></span></div><h3>Pack Office</h3><p>Word, Excel, PowerPoint, Publisher, Outlook et outils Internet.</p></article><article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>IA générative</h3><p>Recherche, synthèse, reformulation, rédaction et création de contenus.</p></article><article class="skill-card"><div class="skill-icon"><i class="fa-solid fa-gears"></i></div><h3>Systèmes & logiciels</h3><p>Installation, configuration et mise en service de systèmes et logiciels.</p></article></div></div></section>
+    <section id="realisations"><div class="container"><div class="section-head"><div class="kicker">Parcours</div><h2>Expériences et réalisations.</h2><p>Des projets qui illustrent ma capacité à organiser l’information, utiliser les outils numériques et transmettre des solutions concrètes.</p></div><div class="timeline"><article><h3>Création du portfolio professionnel</h3><p>Conception et mise en ligne d’un site GitHub Pages pour présenter un parcours, des compétences et des ressources.</p></article><article><h3>Outils numériques & intelligence artificielle</h3><p>Utilisation de l’IA pour rechercher, analyser, reformuler, structurer des documents et produire des contenus.</p></article><article><h3>Logistique & amélioration continue</h3><p>Formation en gestion des approvisionnements, stocks, flux, distribution, production et parc automobile.</p></article></div></div></section>
+    <section class="documents" id="documents"><div class="container"><div class="section-head"><div class="kicker">Bibliothèque</div><h2>Travaux et documents.</h2><p>Une sélection de présentations, mémoires et travaux académiques.</p></div><div class="document-grid"><article class="document-card"><h3><i class="fa-solid fa-file-powerpoint"></i> Présentations</h3><ul><li><a href="docs/Diapo%20G.pptx" target="_blank" rel="noopener">Diapo G</a></li><li><a href="docs/DIAPO%20KLC.pptx" target="_blank" rel="noopener">Diapo KLC</a></li></ul></article><article class="document-card"><h3><i class="fa-solid fa-graduation-cap"></i> Mémoires de licence</h3><ul><li><a href="docs/M%C3%A9moire%20complet%20SP.pdf" target="_blank" rel="noopener">Mémoire complet SP</a></li><li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Fiscalit%C3%A9%20KLC.pdf" target="_blank" rel="noopener">Mémoire de licence en fiscalité</a></li><li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Logistique%20BK.pdf" target="_blank" rel="noopener">Mémoire de licence en logistique BK</a></li><li><a href="docs/M%C3%A9moire%20valid%C3%A9%20%202025.pdf" target="_blank" rel="noopener">Mémoire validé 2025</a></li></ul></article><article class="document-card"><h3><i class="fa-solid fa-book-open"></i> Recherches académiques</h3><ul><li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Logistique%20KK%202025.pdf" target="_blank" rel="noopener">Mémoire de licence en logistique KK</a></li><li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20Management%20DN%202025.pdf" target="_blank" rel="noopener">Mémoire de licence en management</a></li><li><a href="docs/M%C3%A9moire%20de%20Licence%20en%20R%C3%A9seau%20et%20T%C3%A9l%C3%A9communication.pdf" target="_blank" rel="noopener">Mémoire réseau et télécommunication</a></li></ul></article><article class="document-card"><h3><i class="fa-solid fa-file-lines"></i> Méthodologie & travaux</h3><ul><li><a href="docs/M%C3%A9thodologie%20de%20recherche%201.pdf" target="_blank" rel="noopener">Méthodologie de recherche 1</a></li><li><a href="docs/M%C3%A9thodologie%20de%20recherche%202.pdf" target="_blank" rel="noopener">Méthodologie de recherche 2</a></li><li><a href="docs/Travail%20complet%20NK.pdf" target="_blank" rel="noopener">Travail complet NK</a></li></ul></article></div></div></section>
+    <section id="contact"><div class="container"><div class="contact"><div><div class="kicker" style="color:var(--gold)">Contact</div><h2>Échangeons sur un projet ou une opportunité.</h2><p>Pour une collaboration, une demande de document ou une opportunité professionnelle, vous pouvez me contacter directement.</p></div><div class="contact-links"><a href="mailto:nekarioloicprincejoel@gmail.com"><i class="fa-solid fa-envelope"></i> E-mail</a><a href="https://wa.me/23672130432" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a><a href="https://t.me/LoicPrinceJoel" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a><a href="https://www.facebook.com/loic.nekario" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i> Facebook</a></div></div></div></section>
   </main>
-
-  <footer>
-    <div class="container footer-wrap">
-      <div>© 2026 Loïc Prince Joël Nekario · Portfolio professionnel</div>
-      <div><a href="#accueil">Retour en haut</a> · Site hébergé avec GitHub Pages</div>
-    </div>
-  </footer>
+  <a class="whatsapp" href="https://wa.me/23672130432" target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <footer><div class="container footer-wrap"><span>© 2026 Loïc Prince Joël Nekario · Portfolio professionnel</span><a href="#accueil">Retour en haut ↑</a></div></footer>
+  <script>
+    const menuButton=document.getElementById('menuButton');const navLinks=document.getElementById('navLinks');
+    menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',open);menuButton.innerHTML=open?'✕':'☰';});
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.innerHTML='☰';}));
+  </script>
 </body>
 </html>
